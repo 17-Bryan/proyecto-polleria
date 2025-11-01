@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Pinos Chicken's - Los mejores pollos a la brasa de Huancayo</title>
+    <meta name="description" content="Los mejores pollos a la brasa de Huancayo. Tradición, sabor y calidad en cada bocado. Delivery rápido y promociones especiales.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <i class="fas fa-drumstick-bite"></i>
+                PINOS CHICKEN'S
+            </div>
+            
+            <!-- Desktop Menu -->
+            <div class="nav-menu">
+                <a href="#inicio" class="nav-link">Inicio</a>
+                <a href="#menu" class="nav-link">Menú</a>
+                <a href="#promociones" class="nav-link">Promociones</a>
+                <a href="#nosotros" class="nav-link">Nosotros</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </div>
+
+            <!-- Cart and Mobile Menu -->
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-text">Carrito</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#inicio" class="mobile-link">Inicio</a>
+            <a href="#menu" class="mobile-link">Menú</a>
+            <a href="#promociones" class="mobile-link">Promociones</a>
+            <a href="#nosotros" class="mobile-link">Nosotros</a>
+            <a href="#contacto" class="mobile-link">Contacto</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="text-gold">¡SABOR</span><br>
+                <span class="text-white">QUE CONQUISTA!</span>
+            </h1>
+            <p class="hero-subtitle">Los mejores pollos a la brasa de Huancayo</p>
+            <p class="hero-description">Tradición, sabor y calidad en cada bocado</p>
+
+            <div class="hero-buttons">
+                <button class="btn btn-primary" id="orderBtn">
+                    <i class="fas fa-utensils"></i>
+                    HAZ TU PEDIDO AHORA
+                </button>
+                <button class="btn btn-secondary" id="callBtn">
+                    <i class="fas fa-phone"></i>
+                    Llámanos: (064) 123-456
+                </button>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Años de experiencia</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">1000+</div>
+                    <div class="stat-label">Clientes satisfechos</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="stat-label">Calificación</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-utensils"></i>
+                    NUESTRO MENÚ
+                </h2>
+                <p class="section-description">
+                    Descubre nuestros deliciosos platillos preparados con ingredientes frescos y el mejor sazón
+                </p>
+            </div>
+
+            <!-- Menu Categories -->
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="todos">Todos</button>
+                <button class="category-btn" data-category="pollos">Pollos</button>
+                <button class="category-btn" data-category="combos">Combos</button>
+                <button class="category-btn" data-category="complementos">Complementos</button>
+                <button class="category-btn" data-category="bebidas">Bebidas</button>
+            </div>
+
+            <!-- Menu Items -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- Pollo Entero -->
+                <div class="menu-item" data-category="pollos" data-name="Pollo Entero a la Brasa" data-price="45">
+                    <div class="menu-item-image">
+                        <img src="imagenes/POLLO ENTERO.png"Pollo Entero a la Brasa" loading="lazy">
+                        <div class="price-badge">S/ 45</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Pollo Entero a la Brasa</h3>
+                        <p class="menu-item-description">Pollo entero jugoso y dorado con nuestro sazón especial</p>
+                        <button class="add-to-cart-btn" data-item="Pollo Entero a la Brasa" data-price="45">
+                            <i class="fas fa-shopping-cart"></i>
+                            Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Medio Pollo -->
+                <div class="menu-item" data-category="pollos" data-name="Medio Pollo a la Brasa" data-price="25">
+                    <div class="menu-item-image">
+                        <img src="imagenes/medioPollo.webp" alt="Medio Pollo a la Brasa" loading="lazy">
+                        <div class="price-badge">S/ 25</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Medio Pollo a la Brasa</h3>
+                        <p class="menu-item-description">Medio pollo con papas fritas y ensalada criolla</p>
+                        <button class="add-to-cart-btn" data-item="Medio Pollo a la Brasa" data-price="25">
+                            <i class="fas fa-shopping-cart"></i>
+                            Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 1/4 de Pollo -->
+                <div class="menu-item" data-category="pollos" data-name="1/4 de Pollo" data-price="15">
+                    <div class="menu-item-image">
+                        <img src="imagenes/cuartopollo.png" alt="1/4 de Pollo" loading="lazy">
+                        <div class="price-badge">S/ 13</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">1/4 de Pollo</h3>
+                        <p class="menu-item-description">Cuarto de pollo con papas y cremas</p>
+                        <button class="add-to-cart-btn" data-item="1/4 de Pollo" data-price="15">
+                            <i class="fas fa-shopping-cart"></i>
+                            Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Combo Familiar -->
+                <div class="menu-item" data-category="combos" data-name="Combo Familiar" data-price="65">
+                    <div class="menu-item-image">
+                        <img src="imagenes/COMBO FAMILIAR.jpg" alt="Combo Familiar" loading="lazy">
+                        <div class="price-badge">S/ 65</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Combo Familiar</h3>
+                        <p class="menu-item-description">Pollo entero + papas grandes + ensalada + gaseosa 1.5L</p>
+                        <button class="add-to-cart-btn" data-item="Combo Familiar" data-price="65">
+                            <i class="fas fa-shopping-cart"></i>
+                            Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Combo Personal -->
+                <div class="menu-item" data-category="combos" data-name="Combo Personal" data-price="18">
+                    <div class="menu-item-image">
+                        <img src="imagenes/COMBO PERSONAL.jpeg" alt="Combo Personal" loading="lazy">
+                        <div class="price-badge">S/ 18</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Combo Personal</h3>
+                        <p class="menu-item-description">1/4 de pollo + papas + bebida personal</p>
+                        <button class="add-to-cart-btn" data-item="Combo Personal" data-price="18">
+                            <i class="fas fa-shopping-cart"></i>
+                            Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Ensalada Criolla -->
+                <div class="menu-item" data-category="complementos" data-name="Ensalada Criolla" data-price="8">
+                    <div class="menu-item-image">
+                        <img src="imagenes/ensalada criolla.jpg" alt="Ensalada Criolla" loading="lazy">
+                        <div class="price-badge">S/ 8</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Ensalada Criolla</h3>
+                        <p class="menu-item-description">Cebolla, tomate y culantro fresco</p>
+                        <button class="add-to-cart-btn" data-item="Ensalada Criolla" data-price="8">
+                            <i class="fas fa-shopping-cart"></i>
+                            Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Papas Fritas -->
+                <div class="menu-item" data-category="complementos" data-name="Papas Fritas" data-price="10">
+                    <div class="menu-item-image">
+                        <img src="imagenes/papas fritas (1).jpg" alt="Papas Fritas" loading="lazy">
+                        <div class="price-badge">S/ 10</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Papas Fritas</h3>
+                        <p class="menu-item-description">Papas fritas doradas y crujientes</p>
+                        <button class="add-to-cart-btn" data-item="Papas Fritas" data-price="10">
+                            <i class="fas fa-shopping-cart"></i>
+                            Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Inca Kola -->
+                <div class="menu-item" data-category="bebidas" data-name="Inca Kola 500ml" data-price="5">
+                    <div class="menu-item-image">
+                        <img src="imagenes/INKA COLA.png" alt="Inca Kola" loading="lazy">
+                        <div class="price-badge">S/ 5</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Inca Kola 500ml</h3>
+                        <p class="menu-item-description">La bebida del sabor nacional</p>
+                        <button class="add-to-cart-btn" data-item="Inca Kola 500ml" data-price="5">
+                            <i class="fas fa-shopping-cart"></i>
+                            Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Coca Cola -->
+                <div class="menu-item" data-category="bebidas" data-name="Chicha Morada" data-price="5">
+                    <div class="menu-item-image">
+                        <img src="imagenes/CHICHA MORADA.png" alt="Chicha Morada" loading="lazy">
+                        <div class="price-badge">S/ 5</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Chicha Morada</h3>
+                        <p class="menu-item-description">Refresco clásico</p>
+                        <button class="add-to-cart-btn" data-item="Chicha Morada" data-price="5">
+                            <i class="fas fa-shopping-cart"></i>
+                            Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promociones Section -->
+    <section id="promociones" class="promotions-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-fire"></i>
+                    PROMOCIONES ESPECIALES
+                </h2>
+                <p class="section-description">
+                    ¡No te pierdas nuestras increíbles ofertas! Ahorra más mientras disfrutas del mejor sabor
+                </p>
+            </div>
+
+            <div class="promotions-grid">
+                <!-- 2x1 Medio Pollo -->
+                <div class="promotion-card">
+                    <div class="promotion-image">
+                        <img src="imagenes/medioPollo.webp" alt="2x1 Medio Pollo" loading="lazy">
+                        <div class="promotion-badge">2x1</div>
+                    </div>
+                    <div class="promotion-content">
+                        <h3 class="promotion-title">2x1 Medio Pollo</h3>
+                        <p class="promotion-description">Todos los martes 2x1 en medio pollo a la brasa</p>
+                        <div class="promotion-info">
+                            <i class="fas fa-calendar"></i>
+                            <span>Válido todos los martes</span>
+                        </div>
+                        <div class="promotion-highlight">
+                            <i class="fas fa-fire"></i>
+                            <span>¡Oferta limitada!</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Combo Familiar Especial -->
+                <div class="promotion-card">
+                    <div class="promotion-image">
+                        <img src="imagenes/comboPollo.jpg" alt="Combo Familiar" loading="lazy">
+                        <div class="promotion-badge">ESPECIAL</div>
+                    </div>
+                    <div class="promotion-content">
+                        <h3 class="promotion-title">Combo Familiar Especial</h3>
+                        <p class="promotion-description">Pollo entero + papas + ensalada + bebida gratis</p>
+                        <div class="promotion-info">
+                            <i class="fas fa-calendar"></i>
+                            <span>Válido fines de semana</span>
+                        </div>
+                        <div class="promotion-highlight">
+                            <i class="fas fa-gift"></i>
+                            <span>¡Bebida gratis!</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Descuento Web -->
+                <div class="promotion-card">
+                    <div class="promotion-image">
+                        <img src="imagenes/descuentos.png" alt="Descuento Web" loading="lazy">
+                        <div class="promotion-badge">10% OFF</div>
+                    </div>
+                    <div class="promotion-content">
+                        <h3 class="promotion-title">Descuento Web</h3>
+                        <p class="promotion-description">10% descuento en todos los pedidos por la web</p>
+                        <div class="promotion-info">
+                            <i class="fas fa-code"></i>
+                            <span>Código: WEB10</span>
+                        </div>
+                        <div class="promotion-highlight">
+                            <i class="fas fa-laptop"></i>
+                            <span>¡Solo online!</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nosotros Section -->
+    <section id="nosotros" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">
+                        <i class="fas fa-heart"></i>
+                        NUESTRA HISTORIA
+                    </h2>
+                    <p class="about-description">
+                        Desde hace más de 15 años, Pinos Chicken's ha sido sinónimo de calidad y tradición en Huancayo. 
+                        Nuestro secreto está en la receta familiar que se ha transmitido de generación en generación, 
+                        combinando los mejores ingredientes con técnicas tradicionales de cocción.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <span>Ingredientes frescos y naturales</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-fire"></i>
+                            <span>Cocción a la brasa tradicional</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <span>Servicio rápido y eficiente</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-motorcycle"></i>
+                            <span>Delivery en toda la ciudad</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="imagenes/Dueño pollo.jpg" alt="Nuestro Chef" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-comments"></i>
+                    TESTIMONIOS
+                </h2>
+                <p class="section-description">Lo que dicen nuestros clientes satisfechos</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="imagenes/maria.avif" alt="María González" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">María González</h4>
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"El mejor pollo a la brasa de Huancayo! El sabor es increíble y la atención excelente. Siempre pedimos aquí para las reuniones familiares."</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="imagenes/carlos.avif" alt="Carlos Mendoza" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">Carlos Mendoza</h4>
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Siempre pedimos los combos familiares. La calidad es consistente y los precios justos. El delivery es súper rápido."</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="imagenes/ana.jpeg" alt="Ana Torres" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">Ana Torres</h4>
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Me encanta que ahora puedo pedir online! El delivery es rápido y la comida llega caliente. Muy recomendado."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-map-marker-alt"></i>
+                    ENCUÉNTRANOS
+                </h2>
+                <p class="section-description">Visítanos o contáctanos para hacer tu pedido</p>
+            </div>
+
+            <div class="contact-content">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <!-- Dirección -->
+                    <div class="contact-card">
+                        <div class="contact-card-header">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h3>Dirección</h3>
+                        </div>
+                        <p>Av. Mariscal Castilla N° 4146</p>
+                        <p>Tambo 12006, Huancayo</p>
+                        <a href="https://maps.google.com" target="_blank" class="contact-link">
+                            <i class="fas fa-external-link-alt"></i> Ver en Google Maps
+                        </a>
+                    </div>
+
+                    <!-- Contacto -->
+                    <div class="contact-card">
+                        <div class="contact-card-header">
+                            <i class="fas fa-phone"></i>
+                            <h3>Contacto</h3>
+                        </div>
+                        <div class="contact-methods">
+                            <a href="https://wa.me/51064123456" class="contact-method whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>WhatsApp: +51 954 421 152</span>
+                            </a>
+                            <a href="tel:+51064789012" class="contact-method phone">
+                                <i class="fas fa-phone"></i>
+                                <span>Teléfono: +51 945 482 123</span>
+                            </a>
+                            <a href="mailto:info@pinoschickens.com" class="contact-method email">
+                                <i class="fas fa-envelope"></i>
+                                <span>info@pinoschickens.com</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Horarios -->
+                    <div class="contact-card">
+                        <div class="contact-card-header">
+                            <i class="fas fa-clock"></i>
+                            <h3>Horarios</h3>
+                        </div>
+                        <p>Lunes a Domingo</p>
+                        <p class="schedule-hours">11:00 AM - 10:00 PM</p>
+                        <p class="delivery-info">¡Delivery hasta las 9:30 PM!</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <h3 class="form-title">Envíanos un mensaje</h3>
+                        
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary form-submit">
+                            <i class="fas fa-paper-plane"></i>
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Social Media -->
+            <div class="social-section">
+                <h3 class="social-title">Síguenos en redes sociales</h3>
+                <div class="social-links">
+                    <a href="https://facebook.com/pinoschickens" target="_blank" class="social-link facebook">
+                        <i class="fab fa-facebook-f"></i>
+                        <span>Facebook</span>
+                    </a>
+                    <a href="https://instagram.com/pinoschickens" target="_blank" class="social-link instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="https://tiktok.com/@pinoschickens" target="_blank" class="social-link tiktok">
+                        <i class="fab fa-tiktok"></i>
+                        <span>TikTok</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-drumstick-bite"></i>
+                        PINOS CHICKEN'S
+                    </div>
+                    <p class="footer-tagline">Los mejores pollos a la brasa de Huancayo</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navegación</h4>
+                        <a href="#inicio">Inicio</a>
+                        <a href="#menu">Menú</a>
+                        <a href="#promociones">Promociones</a>
+                        <a href="#nosotros">Nosotros</a>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Contacto</h4>
+                        <a href="tel:+51064123456">Teléfono</a>
+                        <a href="https://wa.me/51064123456">WhatsApp</a>
+                        <a href="mailto:info@pinoschickens.com">Email</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Pinos Chicken's. Todos los derechos reservados.</p>
+                <div class="footer-social">
+                    <a href="https://facebook.com/pinoschickens" target="_blank">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://instagram.com/pinoschickens" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://tiktok.com/@pinoschickens" target="_blank">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-content">
+            <div class="cart-header">
+                <h3>Tu Carrito</h3>
+                <button class="cart-close" id="cartClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="empty-cart">Tu carrito está vacío</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <strong>Total: S/ <span id="cartTotal">0.00</span></strong>
+                </div>
+                <button class="btn btn-primary cart-checkout" id="checkoutBtn">
+                    <i class="fas fa-credit-card"></i>
+                    Proceder al Pago
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Container -->
+    <div class="notification-container" id="notificationContainer"></div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner">
+            <i class="fas fa-drumstick-bite"></i>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
